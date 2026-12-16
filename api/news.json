@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "news": [
+    {
+      "id": "ihstudio-bienvenida",
+      "title": "¡Bienvenido a iH Studio Launcher!",
+      "content": "Gracias por usar iH Studio Launcher. Aquí aparecerán las novedades del servidor.\n\nSi encuentras un bug, avísanos en Discord.",
+      "author": {
+        "id": "ihstudio",
+        "username": "iH Studio"
+      },
+      "createdAt": "2026-12-14T00:00:00.000Z",
+      "tags": []
+    }
+  ]
+}
